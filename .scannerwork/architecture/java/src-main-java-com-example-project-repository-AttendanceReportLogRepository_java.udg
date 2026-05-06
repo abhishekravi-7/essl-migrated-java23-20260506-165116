@@ -1,0 +1,101 @@
+
+1.0qlikaccel_Rathinam288_esslJavaFrontend"1778066434160*java2.BË
+T
+Osrc/main/java/com/example/project/repository/AttendanceReportLogRepository.java2
+	
+type3
+	
+MAIN4
+
+package6
+#
+com.example.project.repository7
+A
+<com.example.project.repository.AttendanceReportLogRepository9
+
+	interface10
+
+access11
+
+public12
+
+
+full-range13
+
+(7:1)-(9:2)14
+
+simple-name15
+#
+AttendanceReportLogRepository16
++
+%Recovered#typeBindingLJpaRepository;018
+
+unknown19
+
+
+implements20
+
+
+Repository22
+
+annotated by23
+(
+"Recovered#typeBindingLRepository;025
+
+
+uses26
+3
+-com.example.project.model.AttendanceReportLog28J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j™
+
+17
+171819
+
+21
+212219
+
+27
+272819
+G
+8B
+8910 *
+1 (/:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+24
+242519r‚
+
+81720*
+18 (`
+
+82123*
+1 (
+
+82426*
+1 (
+
+81726*
+18 (E
+
+82726*
+1F (Y

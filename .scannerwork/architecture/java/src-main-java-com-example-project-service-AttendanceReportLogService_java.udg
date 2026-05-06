@@ -1,0 +1,264 @@
+
+1.0qlikaccel_Rathinam288_esslJavaFrontend"1778066435034*java2.Bü	
+N
+Isrc/main/java/com/example/project/service/AttendanceReportLogService.java2
+	
+type3
+	
+MAIN4
+
+package6
+ 
+com.example.project.service7
+;
+6com.example.project.service.AttendanceReportLogService9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(9:1)-(25:2)14
+
+simple-name15
+ 
+AttendanceReportLogService16
+
+Service18
+
+unknown19
+
+annotated by20
+%
+Recovered#typeBindingLService;022
+
+
+uses23
+G
+Acom.example.project.service.AttendanceReportLogService.repository25
+
+field26
+
+private27
+
+(11:5)-(11:60)28
+
+
+repository29
+B
+<com.example.project.repository.AttendanceReportLogRepository31
+
+is type32
+„
+~com.example.project.service.AttendanceReportLogService#<init>(Lcom/example/project/repository/AttendanceReportLogRepository;)V34
+
+method35
+
+(13:5)-(15:6)36
+
+	has param37
+
+calls38
+
+
+references39
+¢
+›com.example.project.service.AttendanceReportLogService#save(Lcom/example/project/model/AttendanceReportLog;)Lcom/example/project/model/AttendanceReportLog;41
+
+(17:5)-(20:6)42
+
+
+save43
+3
+-com.example.project.model.AttendanceReportLog45
+
+returns46
+V
+Pcom.example.project.service.AttendanceReportLogService#findAll()Ljava/util/List;48
+
+(22:5)-(24:6)49
+
+findAll50J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÕ
+G
+8B
+8910 *
+1
+ 
+((:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+44
+444519
+M
+33G
+333435 *
+1 (&28:5B$
+
+
+11
+12
+
+
+13
+36
+
+
+15
+16
+
+21
+212219
+M
+47G
+474835 *
+1& (-28:5B$
+
+
+11
+12
+
+
+13
+49
+
+
+15
+50
+
+30
+303119
+
+17
+171819
+M
+40G
+404135 *
+1  ($28:5B$
+
+
+11
+12
+
+
+13
+42
+
+
+15
+43
+M
+24G
+242526 *
+11 (;28:5B$
+
+
+11
+27
+
+
+13
+28
+
+
+15
+29rž
+
+81720*
+1	 	(	
+
+82123*
+1	 	(	
+
+243032*
+1 (0
+
+243023*
+1 (0
+
+243023*
+11 (;
+
+333037*
+1' (D
+
+33838*
+1 (&
+
+333032*
+1E (O
+
+333023*
+1' (D
+
+33823*
+1	 (
+
+33839*
+1	 (
+
+333023*
+1 (
+
+332439*
+1 (
+
+404446*
+1 (
+
+404437*
+1% (8
+
+404423*
+1 (
+
+404432*
+19 (<
+
+404423*
+1% (8
+
+402439*
+1 (
+
+403023*
+1 (
+
+402439*
+1 (
+
+474423*
+1 ($
+
+472439*
+1 (
+
+473023*
+1 (
+
+472439*
+1 (

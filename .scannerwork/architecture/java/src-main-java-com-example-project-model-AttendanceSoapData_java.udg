@@ -1,0 +1,462 @@
+
+1.0qlikaccel_Rathinam288_esslJavaFrontend"1778066434225*java2.Bö
+D
+?src/main/java/com/example/project/model/AttendanceSoapData.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+com.example.project.model7
+1
+,com.example.project.model.AttendanceSoapData9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(6:1)-(44:2)14
+
+simple-name15
+
+AttendanceSoapData16
+9
+3com.example.project.model.AttendanceSoapData.userId18
+
+field19
+
+private20
+
+(8:5)-(8:27)21
+
+userId22
+;
+5com.example.project.model.AttendanceSoapData.userName24
+
+(9:5)-(9:29)25
+
+userName26
+<
+6com.example.project.model.AttendanceSoapData.timeStamp28
+
+(10:5)-(10:30)29
+
+	timeStamp30
+<
+6com.example.project.model.AttendanceSoapData.direction32
+
+(11:5)-(11:30)33
+
+	direction34
+P
+Jcom.example.project.model.AttendanceSoapData#getUserId()Ljava/lang/String;36
+
+method37
+
+(13:5)-(13:49)38
+
+	getUserId39
+
+
+references40
+Q
+Kcom.example.project.model.AttendanceSoapData#setUserId(Ljava/lang/String;)V42
+
+(14:5)-(14:67)43
+
+	setUserId44
+
+
+uses45
+R
+Lcom.example.project.model.AttendanceSoapData#getUserName()Ljava/lang/String;47
+
+(16:5)-(16:53)48
+
+getUserName49
+S
+Mcom.example.project.model.AttendanceSoapData#setUserName(Ljava/lang/String;)V51
+
+(17:5)-(17:75)52
+
+setUserName53
+S
+Mcom.example.project.model.AttendanceSoapData#getTimeStamp()Ljava/lang/String;55
+
+(19:5)-(19:55)56
+
+getTimeStamp57
+T
+Ncom.example.project.model.AttendanceSoapData#setTimeStamp(Ljava/lang/String;)V59
+
+(20:5)-(20:79)60
+
+setTimeStamp61
+S
+Mcom.example.project.model.AttendanceSoapData#getDirection()Ljava/lang/String;63
+
+(22:5)-(22:55)64
+
+getDirection65
+T
+Ncom.example.project.model.AttendanceSoapData#setDirection(Ljava/lang/String;)V67
+
+(23:5)-(23:79)68
+
+setDirection69
+_
+Ycom.example.project.model.AttendanceSoapData#getTimeAsDateTime()Ljava/time/LocalDateTime;71
+
+(28:5)-(30:6)72
+
+getTimeAsDateTime73
+R
+Lcom.example.project.model.AttendanceSoapData#getTimeOnly()Ljava/lang/String;75
+
+(35:5)-(38:6)76
+
+getTimeOnly77
+O
+Icom.example.project.model.AttendanceSoapData#toString()Ljava/lang/String;79
+
+(40:5)-(43:6)80
+
+toString81J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jê	
+M
+58G
+585937 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+60
+
+
+15
+61
+M
+35G
+353637 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+38
+
+
+15
+39
+M
+50G
+505137 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+52
+
+
+15
+53
+M
+41G
+414237 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+43
+
+
+15
+44
+M
+23G
+232419 *
+1	 	(28:5B$
+
+
+11
+20
+
+
+13
+25
+
+
+15
+26
+M
+66G
+666737 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+68
+
+
+15
+69
+M
+46G
+464737 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+48
+
+
+15
+49
+M
+31G
+313219 *
+1 (28:5B$
+
+
+11
+20
+
+
+13
+33
+
+
+15
+34
+M
+62G
+626337 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+64
+
+
+15
+65
+M
+78G
+787937 *
+1) )(28:5B$
+
+
+11
+12
+
+
+13
+80
+
+
+15
+81
+M
+70G
+707137 *
+1 (+28:5B$
+
+
+11
+12
+
+
+13
+72
+
+
+15
+73
+G
+8B
+8910 *
+1 ( :5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+54G
+545537 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+56
+
+
+15
+57
+M
+17G
+171819 *
+1 (28:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+M
+27G
+272819 *
+1
+ 
+(28:5B$
+
+
+11
+20
+
+
+13
+29
+
+
+15
+30
+M
+74G
+747537 *
+1# #(28:5B$
+
+
+11
+12
+
+
+13
+76
+
+
+15
+77r¯
+
+351740*
+1( (.
+
+41845*
+1, (0
+
+41840*
+1, (0
+
+411740*
+11 (7
+
+462340*
+1* (2
+
+50845*
+10 (4
+
+50840*
+10 (4
+
+502340*
+15 (=
+
+542740*
+1+ (4
+
+58845*
+12 (6
+
+58840*
+12 (6
+
+582740*
+17 (@
+
+623140*
+1+ (4
+
+66845*
+12 (6
+
+66840*
+12 (6
+
+663140*
+17 (@
+
+702740*
+1$ (-
+
+742740*
+1$0 $(9
+
+781740*
+1* *(
+
+782740*
+1*! *(*
+
+783140*
+1*5 *(>

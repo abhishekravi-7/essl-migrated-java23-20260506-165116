@@ -1,0 +1,25 @@
+
+Ycom.example.project.model.AttendanceSoapData#getTimeAsDateTime()Ljava/time/LocalDateTime;I
+?src\main\java\com\example\project\model\AttendanceSoapData.java (*"1*µ
+1 (ˆ
+…
+# (,
+%0java.lang.String"__id*[
+
+__unknown_file (?*=.
+,com.example.project.model.AttendanceSoapData"
+	timeStampí
+ê
+ (-
+%1java.time.LocalDateTime"Pjava.time.LocalDateTime#parse(Ljava/lang/CharSequence;)Ljava/time/LocalDateTime;*7
+
+__unknown_file ("
+java.time.LocalDateTime*4
+
+__unknown_file (
+
+%0java.lang.String"+
+ (.
+
+%1java.time.LocalDateTimeB0.
+,com.example.project.model.AttendanceSoapDataH

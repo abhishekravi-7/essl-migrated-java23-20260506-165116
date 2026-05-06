@@ -1,0 +1,63 @@
+
+Icom.example.project.model.AttendanceSoapData#toString()Ljava/lang/String;I
+?src\main\java\com\example\project\model\AttendanceSoapData.java) )("1*Ÿ
+1* *(…
+‚
+* *(
+%0java.lang.String"__id*X
+
+__unknown_file (<*:.
+,com.example.project.model.AttendanceSoapData"
+userIdi
+g
+* *(
+%1java.lang.String"__concat*$
+* *(
+
+%0java.lang.String*
+* *(
+ | ˆ
+…
+*  *()
+%2java.lang.String"__id*[
+
+__unknown_file (?*=.
+,com.example.project.model.AttendanceSoapData"
+	timeStampz
+x
+* *()
+%3java.lang.String"__concat*$
+* *(
+
+%1java.lang.String*$
+*  *()
+
+%2java.lang.Stringi
+g
+* *(1
+%4java.lang.String"__concat*$
+* *()
+
+%3java.lang.String*
+*, *(1
+ | ˆ
+…
+*4 *(=
+%5java.lang.String"__id*[
+
+__unknown_file (?*=.
+,com.example.project.model.AttendanceSoapData"
+	directionz
+x
+* *(=
+%6java.lang.String"__concat*$
+* *(1
+
+%4java.lang.String*$
+*4 *(=
+
+%5java.lang.String"$
+* *(>
+
+%6java.lang.StringB0.
+,com.example.project.model.AttendanceSoapDataH
